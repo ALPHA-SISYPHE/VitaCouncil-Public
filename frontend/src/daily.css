@@ -1,0 +1,178 @@
+/* Choices live in the thread, details stay with the item. */
+.app-shell .quick-question {
+  display:grid; gap:14px; max-width:620px; margin:18px 0; line-height:1.65;
+  background:#f6faf8; box-shadow:none; border:1px solid #d7eae2;
+}
+.quick-question strong {font-size:1.02rem; line-height:1.55; font-weight:620;}
+.quick-question p {color:#546761; margin-top:3px; font-size:.89rem;}
+.quick-author {display:flex; align-items:center; gap:8px; color:#14604b; font-weight:600; font-size:.9rem;}
+.quick-help {white-space:pre-wrap; overflow-wrap:anywhere;}
+.quick-actions button:disabled {opacity:.6; cursor:default;}
+.quick-actions {display:flex; align-items:stretch; flex-wrap:wrap; gap:8px;}
+.quick-actions button,.workspace .inline-draft {
+  border:1px solid #c5ded3; background:white; color:#075e48;
+  border-radius:10px; padding:8px 13px; min-height:38px;
+  font-size:.875rem; text-align:left; line-height:1.45; overflow-wrap:anywhere;
+}
+.quick-actions button:hover,.workspace button.inline-draft:hover {background:#e3f6ed; border-color:#8fc7b1;}
+.quick-actions .not-now {color:#546761; border-color:transparent; background:none;}
+.held-activity {display:flex; gap:9px; align-items:flex-start; background:#f3f6f5; border-radius:12px;
+  padding:10px 13px; color:#475c55; margin:10px 0 16px; line-height:1.65;}
+.held-activity svg {margin-top:2px; flex:none;}
+.held-activity b,.held-activity span {display:block;}
+.held-activity span {font-size:.875rem;}
+.thread .live-receipt {margin-top:10px; margin-bottom:14px;}
+.workspace .day-item .daily-details {padding-top:7px; max-width:100%; font-size:.84rem; line-height:1.65; overflow-wrap:anywhere;}
+.workspace .day-item .daily-details p {font-size:inherit; color:#455d55; line-height:inherit; margin:0 0 5px;}
+.day-item .daily-details summary {font-size:.84rem; color:#106a52; padding-block:4px; cursor:pointer;}
+.daily-details ul {list-style:none; padding:0; margin:4px auto 9px;}
+.daily-details li {display:flex; flex-wrap:wrap; gap:3px 10px; padding:7px 0; border-bottom:1px solid #e7eeeb;}
+.daily-details li span {color:#536560;}
+.daily-details a {font-weight:500; color:#087458; text-decoration:underline; text-underline-offset:3px;}
+.daily-details a svg {vertical-align:middle;}
+.workspace .day-item .inline-draft {margin:9px 0 0; padding:6px 10px; font-size:.83rem;}
+.workspace .day-item p.caution {font-size:.84rem; color:#865111; margin:.2rem auto .4rem;}
+.payment-note {display:flex; flex-wrap:wrap; gap:5px 15px; line-height:1.55; color:#0c634d; margin:8px 0;}
+.payment-note small {flex-basis:100%; color:#435d56;}
+.recorded {background:#f5faf8; padding-inline:8px; border-radius:12px;}
+@media(max-width:560px) {
+  .quick-actions button {flex:auto; min-height:42px; font-size:.9rem; padding:7px 10px;}
+  .quick-actions .not-now {flex:none;}
+  .app-shell .quick-question {gap:10px; padding:14px;}
+  .thread .live-receipt {width:100%; margin-inline:0;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .app-shell *, .app-shell *::before, .app-shell *::after {transition-duration:0s!important; animation-duration:.001s!important; animation-iteration-count:1!important;}
+}
+
+/* The home view keeps a single writing surface. Secondary entry points never send a question. */
+.sidebar .brand small {
+  font:600 10px/1.5 "Segoe UI",sans-serif; color:#397361; letter-spacing:0; align-self:center;
+  margin-inline-start:1px; padding:0 5px; border-radius:5px; background:#e4f1ec;
+}
+.sidebar nav .side-item:first-child {
+  min-height:40px; background:white; box-shadow:0 1px 4px #143c2d08;
+  border:1px solid #dee9e4; color:#14634f; margin-bottom:5px;
+}
+.sidebar nav .side-item:first-child:hover {background:#edf9f4;border-color:#b9d8cb;}
+.sidebar .icon-dot {border-radius:7px;}
+.sidebar .record .record-content small {color:#62736d;}
+.welcome {
+  --wash:#eff9f5;
+  background:radial-gradient(ellipse 74% 53% at 50% 22%, var(--wash), #fff);
+}
+.welcome[data-expert=risk_auditor] {--wash:#eff7ff;}
+.welcome[data-expert=nutritionist] {--wash:#fff7ed;}
+.welcome[data-expert=fitness_schedule] {--wash:#f5f2ff;}
+.welcome .home-bar {min-height:56px;}
+.welcome .home-bar .model-label {background:#fff; color:#48645b;}
+.welcome-inner {width:min(770px,calc(100% - 72px)); padding:24px 0 clamp(25px,9.25vh,110px);}
+.welcome-lead {gap:20px; padding:0 0 17px;}
+.welcome-lead h1 {font-size:clamp(1.55rem,2.33vw,2.125rem); color:#122e25; letter-spacing:-.035em;}
+.welcome-lead p {color:#526660; font-size:.94rem; text-wrap:pretty; max-width:39rem;}
+.welcome-lead .guide-art {width:108px;height:60px;}
+.welcome .storage-hint {gap:5px;}
+.welcome .object-row {margin:3px 0 9px;}
+.welcome .guide-picker {padding-left:3px;}
+.welcome-inner {container-type:inline-size;}
+.welcome .object-row:has(.team-roster) {justify-content:flex-start;gap:8px 12px;flex-wrap:wrap;}
+.welcome .object-row .storage-hint {margin-left:auto;}
+.team-roster {display:flex;align-items:center;gap:4px;flex-wrap:wrap;}
+.team-roster:before {content:"";height:16px;width:1px;margin-right:6px;background:#d8e4df;}
+.team-roster button {display:inline-flex;gap:5px;padding:5px 7px;min-height:35px;align-items:center;
+  font-size:13px;font-weight:500;color:#38554d;border-radius:10px;}
+.team-roster button .expert-avatar svg {width:14px;height:14px;}
+.team-roster button:is(:hover,:focus-visible,[data-mentioned]) {color:#105d48;background:#e3f4ed;}
+.team-roster button:focus-visible {outline:2px solid #167962;outline-offset:1px;}
+@container (max-width:635px) {
+  .welcome-inner .object-row:has(.team-roster) {row-gap:1px;}
+  .team-roster {order:3;width:100%;column-gap:clamp(1px,2cqw,9px);}
+  .team-roster:before {display:none;}
+  .team-roster button {padding:5px 3px;min-height:37px;font-size:clamp(12px,4cqw,13px);}
+}
+@container (max-width:325px) {
+  .team-roster {justify-content:space-between;}
+  .team-roster button {gap:3px;}
+}
+.welcome .home-composer::before {background:none;}
+.welcome .composer .vc-sender {
+  border:1px solid #cedfd8; border-radius:22px;
+  box-shadow:0 3px 8px #254c3606,0 16px 44px -18px #1c5c4033;
+}
+.welcome .composer .vc-sender:focus-within {
+  border-color:#76b6a0;box-shadow:0 0 0 3px #16885a11,0 16px 44px -18px #1c5c4036;
+}
+.welcome .resume-plan {
+  display:flex; align-items:center; width:100%; gap:9px; margin:14px 0 0; padding:11px 15px;
+  background:#eff8f4; color:#155d48; font-size:.875rem; line-height:1.5; text-align:left;
+  border:1px solid #d5eae1; border-radius:13px;
+}
+.resume-plan strong {font-weight:600;}
+.resume-plan span {font-size:.8125rem; color:#4d6a60; margin-inline-start:auto;}
+.resume-plan svg {flex-shrink:0;}
+.welcome .resume-plan:hover {background:#e1f4eb;}
+.welcome .scenes {gap:7px; margin:25px 0 10px;}
+.welcome .scenes button {padding:7px 14px; line-height:1.5;}
+.welcome .prompt-list {display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.welcome .prompt-list button {
+  border-radius:14px;padding:15px 17px; background:#fff; border:1px solid #e2eae6;
+  display:grid; grid-template-columns:1fr auto; gap:10px 12px; align-content:center; align-items:center;
+  font-size:.93rem; line-height:1.55; transition:border-color .15s, box-shadow .15s;
+}
+.welcome .prompt-list button span {grid-column:1/-1;grid-row:2; text-wrap:pretty;}
+.welcome .prompt-list button small {grid-row:1; justify-self:start; letter-spacing:.03em;}
+.welcome .prompt-list .prompt-arrow {grid-row:1;grid-column:2;}
+.welcome .prompt-list button:hover {border-color:#add6c7; box-shadow:0 4px 10px #2758490d;}
+.welcome:not([data-expert=team]) .prompt-list button span {grid-column:1;grid-row:1;}
+.welcome:not([data-expert=team]) .prompt-list button {min-height:74px;}
+.discussion .prior-opinion {font-size:.8975rem;line-height:1.6; padding:.65rem 0; color:#556861;}
+.prior-opinion summary {cursor:pointer;}
+.prior-opinion p {padding-top:.4rem;}
+.prior-opinion[open] {background:#f8faf9;border-radius:10px;padding:.8rem 1rem;}
+.app-shell .live-progress {align-items:center;row-gap:8px;}
+.app-shell .live-progress .stop-round {white-space:nowrap;min-height:30px;}
+.workspace .day-item h4 {flex-wrap:wrap;row-gap:4px;}
+@media (max-width:1060px) {
+  .sidebar .brand small {display:none;}
+  .welcome .scenes {gap:2px;}
+  .welcome .scenes button {padding-inline:10px;}
+}
+@media (min-width:761px) and (max-height:800px) {
+  .welcome .home-bar {min-height:45px;}
+  .welcome-inner {padding:12px 0 18px;}
+  .welcome-lead {padding-bottom:10px;}
+  .welcome .scenes {margin:16px 0 7px;}
+  .welcome .prompt-list button {padding:11px 15px;gap:7px;}
+}
+@media (max-width:760px) {
+  .welcome .home-bar {min-height:46px;gap:5px;padding-inline:12px;flex-wrap:wrap;}
+  .welcome .home-bar button {line-height:1.5;}
+  .welcome-inner {margin:8px auto auto;width:calc(100% - 32px);padding:12px 0 16px;}
+  .welcome-lead {gap:13px;padding-bottom:13px;}
+  .welcome-lead .guide-art {width:80px;height:46px;border-radius:11px;}
+  .welcome-lead h1 {font-size:1.33rem;line-height:1.35;}
+  .welcome-lead p {font-size:.85rem;line-height:1.65;}
+  .welcome .prompt-list {grid-template-columns:minmax(0,1fr);gap:0;}
+  .welcome .prompt-list button,.welcome:not([data-expert=team]) .prompt-list button {
+    padding:12px 5px;min-height:52px;border:0;border-bottom:1px solid #e5efea;
+    display:flex;gap:9px;align-items:center;border-radius:0;font-size:.9rem;
+  }
+  .welcome .prompt-list button small {order:-1;flex:none;padding:3px 7px;}
+  .welcome .resume-plan {font-size:.8125rem;padding:11px;gap:6px;}
+  .welcome .resume-plan span {font-size:.75rem;}
+  .welcome .scenes {margin:16px 0 4px;gap:3px;}
+  .welcome .scenes button {font-size:.84rem;}
+  .app-shell .compose-lane .composer .vc-sender {box-shadow:0 2px 8px #14513a0c;}
+  .app-shell .compose-lane {padding-bottom:max(4px,env(safe-area-inset-bottom));}
+}
+@media (max-width:410px) {
+  .welcome .resume-plan span {font-size:.72rem;}
+  .welcome .prompt-list button small svg {display:none;}
+  .welcome .prompt-list button .prompt-arrow {height:15px;width:15px;}
+  .welcome .resume-plan {flex-wrap:wrap;}
+  .welcome .resume-plan>svg:last-child {display:none;}
+}
+@media (max-height:530px) and (max-width:760px) {
+  .welcome-lead {display:none;}
+  .app-shell .compose-lane footer {display:none;}
+}

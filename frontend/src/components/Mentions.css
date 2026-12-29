@@ -1,0 +1,74 @@
+.sender-bar .mention-trigger {
+  border-radius:20px; flex:none; padding:6px 9px; min-height:32px;
+  color:#435a51; background:#f3f6f5; font-size:13px; white-space:nowrap;
+}
+.sender-bar .mention-trigger:hover:not(:disabled),.sender-bar .mention-trigger[aria-expanded=true] {
+  color:var(--sea); background:var(--mint);
+}
+.sender-bar .mention-trigger:disabled {color:#8b9994;}
+.composer .mention-options {
+  position:absolute; z-index:2; inset:auto auto calc(100% + 6px) 0; width:min(328px,100%);
+  background:white; border:1px solid #dbe9e3; box-shadow:0 6px 24px #19382e17;
+  border-radius:16px; padding:5px; display:grid; gap:2px;
+}
+.composer .mention-options[data-below] {inset:calc(100% + 6px) auto auto 0;}
+.mention-options button {
+  display:flex; align-items:center; justify-content:flex-start; gap:9px; min-width:0;
+  min-height:44px; border-radius:11px; padding:6px 9px; color:#193a31; font-size:14px;
+}
+.mention-options button[aria-selected=true] {background:#ebf7f1;box-shadow:inset 0 0 0 1px #b4ddcd;}
+.mention-options button:hover {background:#e2f4ec;}
+.mention-options i {display:inline-grid; place-items:center; flex:none; width:28px; height:28px; border-radius:50%;}
+.mention-options span {font-weight:600; white-space:nowrap;}
+.mention-options small {color:#53655f; margin-left:auto;}
+
+.composer .reply-preview {
+  display:grid; grid-template-columns:minmax(0,1fr) auto 32px;
+  grid-template-areas:"author picker cancel" "detail detail cancel";
+  align-items:center; column-gap:6px; margin:10px 12px 0; padding:4px 3px 6px 10px;
+  border:0; border-radius:8px;
+  font-size:13px; line-height:1.5; background:#f2f3f5; color:#62666d;
+}
+.composer .vc-sender:has(.reply-preview) .ant-sender-content {padding-top:9px;}
+.reply-preview .reply-author {grid-area:author; color:#62666d; font-weight:400;}
+.reply-preview .reply-author span {font-weight:400;white-space:nowrap;}
+.reply-preview .reply-detail {grid-area:detail; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.reply-preview[data-warning] {border-color:#dba860;background:#fff8ed;color:#774c15;}
+.reply-preview[data-warning] .reply-author {color:#774c15;}
+.reply-preview[data-warning] .reply-detail {white-space:normal;}
+.reply-preview .reply-slot {white-space:nowrap;font-variant-numeric:tabular-nums;}
+.reply-preview .reply-cancel {
+  grid-area:cancel; border-radius:9px; min-height:36px; align-self:stretch; color:#53655f;
+}
+.reply-preview .reply-picker {
+  grid-area:picker; position:relative; display:flex; align-items:center; gap:2px;
+  border-radius:7px; min-height:30px; padding:0 5px; font-size:12.5px; color:#17634d;
+}
+.reply-preview .reply-picker select {
+  position:absolute; inset:0; width:100%; height:100%; cursor:pointer; opacity:0; font-size:16px;
+}
+.reply-preview .reply-picker:focus-within {outline:2px solid #0e9573; outline-offset:1px;}
+.reply-preview .reply-cancel:hover:not(:disabled),.reply-preview .reply-picker:hover:not(:has(:disabled)) {background:#dfefe7;}
+.reply-preview .reply-cancel:disabled,.reply-preview .reply-picker:has(:disabled) {opacity:.6;}
+
+/* 软键盘上方只占一行，保留原输入框的可用宽度。 */
+.composer .mention-options[data-compact] {grid-template-columns:repeat(3,minmax(0,1fr));width:min(352px,100%);padding:4px;}
+.mention-options[data-compact] button {gap:4px;justify-content:center;padding:4px 1px;font-size:13px;}
+.mention-options[data-compact] i {width:24px;height:24px;}
+.mention-options[data-compact] small {display:none;}
+/* 右侧计划与左栏同时打开时，桌面端可用宽度也会收窄。 */
+@media (min-width:992px) and (max-width:1080px) {
+  .compose-lane .sender-bar:has(.mention-trigger) {gap:5px;}
+  .compose-lane .sender-bar:has(.mention-trigger) .sender-target {padding-inline:3px;}
+  .compose-lane .sender-bar .mention-trigger {padding:6px;}
+  .compose-lane .sender-bar .mention-trigger span {display:none;}
+}
+@media (max-width:600px) {
+  .sender-bar .mention-trigger {padding:6px;min-width:33px;min-height:33px;}
+  .sender-bar .mention-trigger span {display:none;}
+  .composer .reply-preview {margin:8px 8px 0; column-gap:3px; grid-template-columns:minmax(0,1fr) auto 36px;}
+  .reply-preview .reply-picker {min-height:34px;}
+}
+@media (max-width:375px) {
+  .composer .sender-bar:has(.mention-trigger) {gap:2px;}
+}

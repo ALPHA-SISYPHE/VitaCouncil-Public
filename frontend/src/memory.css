@@ -1,0 +1,54 @@
+.memory-choice {border:1px solid #d7e8df;background:#f5faf7;border-radius:15px;padding:14px 16px;margin:0 0 14px;}
+.memory-choice .memory-row,.memory-tabs,.memory-toolbar,.memory-actions,.memory-item-top,.memory-notice,.memory-notice>div {
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.memory-choice .memory-row,.memory-item-top,.memory-toolbar {justify-content:space-between;}
+.memory-row label {display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:#184d3d;}
+.memory-row label svg {color:var(--sea);}
+.memory-choice p,.memory-panel p {font-size:13px;line-height:1.62;margin:7px 0;color:#53645d;overflow-wrap:anywhere;}
+.memory-choice p:last-child,.memory-panel p:last-child {margin-bottom:0;}
+.memory-choice strong {color:var(--sea);}
+.memory-choice .memory-error {color:#8c421d;}
+.memory-choice .memory-error button,.memory-panel .memory-source {color:var(--sea);text-decoration:underline;text-underline-offset:3px;}
+.memory-tabs {margin:0 0 14px;padding:4px;border-radius:12px;background:var(--tint);gap:3px;}
+.memory-tabs button {flex:1 1 100px;min-height:36px;border-radius:9px;font-size:14px;}
+.memory-tabs button[aria-pressed=true] {background:#fff;color:var(--sea);box-shadow:0 1px 4px #243d3320;font-weight:600;}
+.memory-panel,.memory-edit {display:grid;grid-template-columns:minmax(0,1fr);gap:12px;}
+.memory-panel h3,.memory-edit h3 {margin:0;font-size:15px;}
+.memory-edit {border:1px solid #d4e7df;padding:14px;border-radius:12px;background:#f8fbf9;}
+.memory-edit label,.memory-edit-fields {min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;font-size:13px;}
+.memory-edit-fields {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.memory-edit select,.memory-edit input {box-sizing:border-box;min-height:34px;min-width:0;width:100%;background:white;
+  font:inherit;color:var(--ink);border:1px solid #d6dfdb;border-radius:9px;padding:4px 8px;}
+.memory-edit textarea {resize:vertical;}
+.memory-actions {justify-content:flex-end;}
+.memory-panel .memory-list {display:grid;gap:9px;list-style:none;padding:0;margin:0;}
+.memory-list li {min-width:0;padding:13px 15px;border:1px solid #e0e7e4;border-radius:13px;}
+.memory-list .memory-quote {font-size:15px;line-height:1.55;white-space:pre-wrap;color:var(--ink);}
+.memory-list .memory-detail,.memory-list .memory-source,.memory-panel .memory-history summary {font-size:12px;overflow-wrap:anywhere;}
+.memory-list .memory-source {text-align:left;max-width:100%;justify-content:flex-start;}
+.memory-list .memory-item-top span {font-size:12px;padding:2px 8px;border-radius:6px;background:var(--mint);color:var(--sea);}
+.memory-list .memory-item-top span[data-state=review] {background:#fff2de;color:#875916;}
+.memory-list .memory-item-top span[data-state=previous],.memory-list .memory-item-top span[data-state=resolved],
+.memory-list .memory-item-top span[data-state=expired] {background:var(--tint);color:var(--muted);}
+.memory-list .memory-actions {margin-top:6px;gap:3px;}
+.memory-list .memory-actions .ant-btn {font-size:13px;padding:3px 8px;min-height:30px;}
+.memory-panel .memory-history summary {cursor:pointer;padding:10px 0;color:var(--muted);}
+.memory-panel .memory-empty {text-align:center;background:#f8faf9;border-radius:14px;padding:24px 18px;}
+.memory-empty svg {margin:0 auto 10px;color:var(--sea);}
+.main-workspace:has(>.memory-notice) {display:flex;flex-direction:column;}
+.main-workspace:has(>.memory-notice)>.welcome,.main-workspace:has(>.memory-notice)>.chat-view {flex:1;min-height:0;}
+.main-workspace .memory-notice {flex:none;max-height:22dvh;overflow:auto;font-size:13px;color:#13664e;
+  justify-content:center;border-bottom:1px solid #dfefe7;background:#f3faf6;padding:5px 12px;line-height:1.5;}
+.memory-notice button {padding:4px 6px;border-radius:7px;}
+.memory-notice button:hover {background:#def2e8;}
+.memory-notice>div>button {padding:4px 10px;background:#fff;border:1px solid #c4ded2;}
+.memory-notice>div>button:first-child {background:var(--sea);color:#fff;border-color:var(--sea);}
+@media(max-width:520px) {
+  .memory-choice,.memory-list li,.memory-edit {padding:11px 12px;}
+  .memory-edit-fields {grid-template-columns:minmax(0,1fr);}
+  .memory-tabs button {font-size:13px;}
+  .main-workspace .memory-notice,.memory-notice>div {font-size:12px;gap:4px;}
+  .memory-notice>div>button {padding:5px 8px;}
+  .memory-notice>div {justify-content:center;}
+}

@@ -1,0 +1,390 @@
+{
+  "version": "1.0",
+  "met_definition": "1 MET 表示静息代谢，约 3.5 mL O2/(kg·min)，也约 1 kcal/(kg·h)。定义见成人体力活动纲要 Compendium of Physical Activities（Ainsworth 等，2011）。",
+  "energy_formula": "(MET - 1) * 3.5 * weight_kg / 200 * duration_min",
+  "gross_energy_formula": "MET * 3.5 * weight_kg / 200 * duration_min",
+  "energy_note": "计划运动额外消耗减去 1 MET 静息，避免与已含全天静息的基线重复。总 TDEE = baseline_tdee_kcal + 额外消耗。各动作 MET 是本地样例，只与该定义内部一致，未逐条对应纲要活动编码。若基线不含该时段静息，或被替代活动高于 1 MET，需按营养师口径重算。",
+  "note": "本地样例动作库（40项，覆盖跑步机、泳池、划船机等）：膝伤期仅把高冲击/深蹲类动作标记为禁忌，医学结论仍以风控专家和就医核实为准。",
+  "exercises": [
+    {
+      "name": "快走",
+      "met": 3.5,
+      "duration_min": 30,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "outdoor",
+      "equipment": "none"
+    },
+    {
+      "name": "平地骑行",
+      "met": 4.2,
+      "duration_min": 30,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "outdoor",
+      "equipment": "bicycle"
+    },
+    {
+      "name": "游泳",
+      "met": 5.0,
+      "duration_min": 30,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "any",
+      "equipment": "pool"
+    },
+    {
+      "name": "椭圆机",
+      "met": 4.5,
+      "duration_min": 30,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "gym",
+      "equipment": "machine"
+    },
+    {
+      "name": "弹力带划船",
+      "met": 3.0,
+      "duration_min": 25,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "band"
+    },
+    {
+      "name": "坐姿哑铃推举",
+      "met": 3.2,
+      "duration_min": 25,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "gym",
+      "equipment": "dumbbell"
+    },
+    {
+      "name": "墙面俯卧撑",
+      "met": 3.5,
+      "duration_min": 20,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "平板支撑",
+      "met": 3.0,
+      "duration_min": 15,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "mat"
+    },
+    {
+      "name": "死虫式",
+      "met": 2.8,
+      "duration_min": 15,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "mat"
+    },
+    {
+      "name": "温和瑜伽",
+      "met": 2.5,
+      "duration_min": 25,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "mat"
+    },
+    {
+      "name": "水中行走",
+      "met": 3.5,
+      "duration_min": 30,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "any",
+      "equipment": "pool"
+    },
+    {
+      "name": "坐姿踏步",
+      "met": 2.5,
+      "duration_min": 20,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "跑步机快走",
+      "met": 3.8,
+      "duration_min": 30,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "any",
+      "equipment": "treadmill"
+    },
+    {
+      "name": "跑步机爬坡走",
+      "met": 5.0,
+      "duration_min": 30,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "any",
+      "equipment": "treadmill"
+    },
+    {
+      "name": "跑步机慢跑",
+      "met": 6.5,
+      "duration_min": 30,
+      "intensity": "medium",
+      "knee_safe": false,
+      "scene": "any",
+      "equipment": "treadmill",
+      "reason": "跑步落地冲击较大，膝伤期避免",
+      "replacement": "跑步机快走"
+    },
+    {
+      "name": "站姿提踵",
+      "met": 2.8,
+      "duration_min": 20,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "原地摆臂踏步",
+      "met": 3.0,
+      "duration_min": 20,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "靠墙天使",
+      "met": 2.5,
+      "duration_min": 20,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "太极",
+      "met": 3.0,
+      "duration_min": 30,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "八段锦",
+      "met": 2.5,
+      "duration_min": 25,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "整理拉伸",
+      "met": 2.3,
+      "duration_min": 15,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "低冲击有氧操",
+      "met": 4.0,
+      "duration_min": 25,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "none"
+    },
+    {
+      "name": "猫牛式",
+      "met": 2.3,
+      "duration_min": 15,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "mat"
+    },
+    {
+      "name": "臀桥",
+      "met": 3.0,
+      "duration_min": 20,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "mat"
+    },
+    {
+      "name": "鸟狗式",
+      "met": 2.8,
+      "duration_min": 15,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "mat"
+    },
+    {
+      "name": "弹力带推胸",
+      "met": 3.2,
+      "duration_min": 20,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "band"
+    },
+    {
+      "name": "哑铃弯举",
+      "met": 3.0,
+      "duration_min": 20,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "home",
+      "equipment": "dumbbell"
+    },
+    {
+      "name": "划船机",
+      "met": 5.5,
+      "duration_min": 30,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "gym",
+      "equipment": "rower"
+    },
+    {
+      "name": "动感单车",
+      "met": 6.0,
+      "duration_min": 30,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "gym",
+      "equipment": "spin_bike"
+    },
+    {
+      "name": "水中慢跑",
+      "met": 5.2,
+      "duration_min": 25,
+      "intensity": "medium",
+      "knee_safe": true,
+      "scene": "any",
+      "equipment": "pool"
+    },
+    {
+      "name": "水中拉伸",
+      "met": 2.5,
+      "duration_min": 20,
+      "intensity": "low",
+      "knee_safe": true,
+      "scene": "any",
+      "equipment": "pool"
+    },
+    {
+      "name": "自重深蹲",
+      "met": 4.5,
+      "duration_min": 20,
+      "intensity": "medium",
+      "knee_safe": false,
+      "scene": "home",
+      "equipment": "none",
+      "reason": "深蹲对膝关节负荷较大，膝伤期避免",
+      "replacement": "坐姿踏步"
+    },
+    {
+      "name": "跑步",
+      "met": 7.0,
+      "duration_min": 30,
+      "intensity": "high",
+      "knee_safe": false,
+      "scene": "outdoor",
+      "equipment": "none",
+      "reason": "高冲击动作，膝伤期避免",
+      "replacement": "快走"
+    },
+    {
+      "name": "跳绳",
+      "met": 10.0,
+      "duration_min": 15,
+      "intensity": "high",
+      "knee_safe": false,
+      "scene": "home",
+      "equipment": "rope",
+      "reason": "重复落地冲击较大，膝伤期避免",
+      "replacement": "快走"
+    },
+    {
+      "name": "开合跳",
+      "met": 7.5,
+      "duration_min": 15,
+      "intensity": "high",
+      "knee_safe": false,
+      "scene": "home",
+      "equipment": "none",
+      "reason": "侧向落地冲击较大，膝伤期避免",
+      "replacement": "快走"
+    },
+    {
+      "name": "波比跳",
+      "met": 8.0,
+      "duration_min": 15,
+      "intensity": "high",
+      "knee_safe": false,
+      "scene": "home",
+      "equipment": "none",
+      "reason": "包含跳跃和深蹲发力，膝伤期避免",
+      "replacement": "墙面俯卧撑"
+    },
+    {
+      "name": "深蹲跳",
+      "met": 8.5,
+      "duration_min": 15,
+      "intensity": "high",
+      "knee_safe": false,
+      "scene": "home",
+      "equipment": "none",
+      "reason": "膝负荷和落地冲击均较高，膝伤期避免",
+      "replacement": "弹力带划船"
+    },
+    {
+      "name": "高抬腿",
+      "met": 8.0,
+      "duration_min": 15,
+      "intensity": "high",
+      "knee_safe": false,
+      "scene": "home",
+      "equipment": "none",
+      "reason": "高频率抬膝冲击，膝伤期避免",
+      "replacement": "坐姿哑铃推举"
+    },
+    {
+      "name": "登山跑",
+      "met": 8.0,
+      "duration_min": 15,
+      "intensity": "high",
+      "knee_safe": false,
+      "scene": "home",
+      "equipment": "none",
+      "reason": "持续屈膝支撑，膝伤期避免",
+      "replacement": "平板支撑"
+    },
+    {
+      "name": "箭步蹲",
+      "met": 5.0,
+      "duration_min": 20,
+      "intensity": "medium",
+      "knee_safe": false,
+      "scene": "home",
+      "equipment": "none",
+      "reason": "单膝负荷较大，膝伤期避免",
+      "replacement": "温和瑜伽"
+    }
+  ]
+}

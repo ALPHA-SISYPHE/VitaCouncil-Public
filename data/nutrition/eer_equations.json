@@ -1,0 +1,99 @@
+{
+  "version": "nutrition-eer-equations-2026-12-17.1",
+  "source_id": "HEALTH_CANADA_EER_2023",
+  "source_section": "Adults 19 years and older",
+  "transport_response_sha256": "630befe2b9ff82ce8533252cd833d0f40a96a7f316009001d53b2641d5ef630f",
+  "equation": "constant + age_coefficient * age_years + height_coefficient * height_cm + weight_coefficient * weight_kg",
+  "result_unit": "kcal/day",
+  "minimum_age_years": 19,
+  "exclusions": [
+    "pregnancy",
+    "lactation",
+    "special clinical nutrition needs"
+  ],
+  "activity_categories": {
+    "inactive": {
+      "pal_min_inclusive": 1.0,
+      "pal_max_exclusive": 1.53
+    },
+    "low_active": {
+      "pal_min_inclusive": 1.53,
+      "pal_max_exclusive": 1.68
+    },
+    "active": {
+      "pal_min_inclusive": 1.68,
+      "pal_max_exclusive": 1.85
+    },
+    "very_active": {
+      "pal_min_inclusive": 1.85,
+      "pal_max_exclusive": 2.5
+    }
+  },
+  "equations": [
+    {
+      "sex": "male",
+      "activity_level": "inactive",
+      "constant": 753.07,
+      "age_coefficient": -10.83,
+      "height_coefficient": 6.5,
+      "weight_coefficient": 14.1
+    },
+    {
+      "sex": "male",
+      "activity_level": "low_active",
+      "constant": 581.47,
+      "age_coefficient": -10.83,
+      "height_coefficient": 8.3,
+      "weight_coefficient": 14.94
+    },
+    {
+      "sex": "male",
+      "activity_level": "active",
+      "constant": 1004.82,
+      "age_coefficient": -10.83,
+      "height_coefficient": 6.52,
+      "weight_coefficient": 15.91
+    },
+    {
+      "sex": "male",
+      "activity_level": "very_active",
+      "constant": -517.88,
+      "age_coefficient": -10.83,
+      "height_coefficient": 15.61,
+      "weight_coefficient": 19.11
+    },
+    {
+      "sex": "female",
+      "activity_level": "inactive",
+      "constant": 584.9,
+      "age_coefficient": -7.01,
+      "height_coefficient": 5.72,
+      "weight_coefficient": 11.71
+    },
+    {
+      "sex": "female",
+      "activity_level": "low_active",
+      "constant": 575.77,
+      "age_coefficient": -7.01,
+      "height_coefficient": 6.6,
+      "weight_coefficient": 12.14
+    },
+    {
+      "sex": "female",
+      "activity_level": "active",
+      "constant": 710.25,
+      "age_coefficient": -7.01,
+      "height_coefficient": 6.54,
+      "weight_coefficient": 12.34
+    },
+    {
+      "sex": "female",
+      "activity_level": "very_active",
+      "constant": 511.83,
+      "age_coefficient": -7.01,
+      "height_coefficient": 9.07,
+      "weight_coefficient": 12.56
+    }
+  ],
+  "limitations": "US/Canada population equations. Activity category assignment is uncertain and individual prediction error remains. Active and very_active are conditional bands, not a requirement to classify a person from occupation alone. No fixed weight-loss deficit or new planned exercise increment is included."
+}

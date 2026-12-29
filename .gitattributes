@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.jpg binary
+
+# Keep Vite outputs and the corresponding public files byte-identical on Windows.
+frontend/index.html text eol=lf
+frontend/public/favicon.svg text eol=lf
+web/index.html text eol=lf
+web/favicon.svg text eol=lf
+web/assets/*.js text eol=lf
+web/assets/*.css text eol=lf
+
+# Preserve literal spaces inside the generated calendar bundle.
+web/assets/calendar-*.js whitespace=-blank-at-eol

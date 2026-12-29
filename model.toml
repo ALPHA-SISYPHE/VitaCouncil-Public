@@ -1,0 +1,5 @@
+# 保存后先停再启动。此处不填写密钥。
+provider = "nc"
+ports = { nc = 8052, ecnu = 8152 }
+# 仅 NC 生效，可选 low / medium / high。
+reasoning_effort = "medium"

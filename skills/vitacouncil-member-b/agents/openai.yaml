@@ -1,0 +1,3 @@
+interface:
+  display_name: "VitaCouncil 全栈主执行"
+  short_description: "负责三位专家、服务端与界面整合，按用户任务验证并交付可运行产品"

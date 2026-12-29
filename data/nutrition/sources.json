@@ -1,0 +1,92 @@
+{
+  "version": "nutrition-sources-2026-12-27.1",
+  "sources": [
+    {
+      "source_id": "USDA_SR28",
+      "title": "USDA National Nutrient Database for Standard Reference Release 28 (September 2015)",
+      "publisher": "USDA Agricultural Research Service",
+      "version": "SR28-2015",
+      "url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/dnload/sr28asc.zip",
+      "license": "US government food composition data in the public domain; cite USDA SR28. Mirror code license does not alter USDA data provenance.",
+      "retrieved_at": "2026-12-15",
+      "retrieval_method": "Official USDA TLS endpoints unavailable from this environment. Original USDA ASCII data retrieved through public GitHub transport mirror, not independently compared with an official download byte for byte.",
+      "transport_files": [
+        {
+          "url": "https://raw.githubusercontent.com/alyssaq/usda-sqlite/master/data/FOOD_DES.txt",
+          "sha256": "bb2047218cdad1d830da69e760386409fde3b7afabceae604c5479f280d4fa2e"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/alyssaq/usda-sqlite/master/data/NUT_DATA.txt",
+          "sha256": "506c9ee39a276ac8f53565d270597e430944ec3363adb53a91cc6ee8c061fac5"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/alyssaq/usda-sqlite/master/data/sr28_doc.pdf",
+          "sha256": "0d6c3d90be6ad90f6cf942031e7b869d6f7f45dfaf9f0efda9c8aae20fb42314"
+        }
+      ],
+      "locator": "NDB_No retained per food; original selected USDA rows in usda_sr28_extract.json",
+      "limitations": "American foods and 2015 composition. These are ingredient estimates and may differ from Chinese varieties, food brands and cooking losses. Raw ingredient equivalents are explicit. No purine values supplied.",
+      "catalog_page": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/sr11-sr28",
+      "rechecked_at": "2026-12-27",
+      "recheck_method": "Re-read FOOD_DES and NUT_DATA for new ingredients from the same mirror. SHA-256 matched both stored transport hashes. The USDA archive page confirms SR28. Direct ZIP download failed, so byte-for-byte origin equality is unverified."
+    },
+    {
+      "source_id": "YINGKOU_20260721",
+      "title": "农副产品市场零售参考价格表",
+      "publisher": "营口市发展和改革委员会",
+      "version": "2026-07-21",
+      "url": "https://fgw.yingkou.gov.cn/jqjclmsm/20260721/da76d5bc-c9c9-47d0-87dd-39b62ebe5e35.html",
+      "retrieved_at": "2026-12-15",
+      "locator": "2026-07-21 current-price column, nominal table header 500g/RMB, milk specification 500ml. Oil barrel size is unstated; 5L is an explicit scenario assumption only.",
+      "license": "Public government price facts, attributed",
+      "limitations": "Historical regional reference, not current/local quotes. Soybean oil package amount is unstated and its 5L scenario assumption is not an official price-unit fact. Ingredient estimates do not guarantee restaurant prices.",
+      "sha256": "c77fc3fa3a870759b28e58d7a2986f643d4ae0f5e328eba7dcae04e53dc9436a",
+      "local_reference_extract": "price_reference_extract.json",
+      "retrieval_method": "Official page fetched with Python urllib on 2026-12-15. SHA256 is recorded. Table fields were checked against price_reference_extract.json."
+    },
+    {
+      "source_id": "HEALTH_CANADA_EER_2023",
+      "title": "Equations to Estimate Energy Requirement",
+      "publisher": "Health Canada",
+      "version": "Dietary Reference Intakes for Energy 2023, adult 19+ equations and four PAL categories",
+      "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/equations-estimate-energy-requirement.html",
+      "retrieved_at": "2026-12-15",
+      "verification_method": "Official Health Canada page content obtained through r.jina.ai transport proxy on 2026-12-15. Direct origin TLS failed, so no direct-origin byte comparison is claimed. The adult 19+ table was checked for all eight sex-by-activity equation coefficient sets and all four PAL boundaries.",
+      "locator": "Adult 19+ equations table; female/male inactive, low active, active and very active columns; PAL boundaries 1.00?<1.53, 1.53?<1.68, 1.68?<1.85, 1.85?<2.50; variables age years, height cm, weight kg, EER kcal/day.",
+      "license": "Equation coefficients attributed to Health Canada/NASEM DRI 2023.",
+      "limitations": "US/Canada population equations, not validated specifically for Chinese adults. Activity category assignment and individual prediction error matter. Active categories are conditional estimates, not a clinical prescription. EER estimates usual needs, not prescribed individual treatment.",
+      "verification_status": "verified",
+      "usable_for_estimation": true,
+      "transport_url": "https://r.jina.ai/https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/equations-estimate-energy-requirement.html",
+      "transport_response_sha256": "630befe2b9ff82ce8533252cd833d0f40a96a7f316009001d53b2641d5ef630f",
+      "local_equation_extract": "eer_equations.json"
+    },
+    {
+      "source_id": "NASEM_EER_2023",
+      "title": "Dietary Reference Intakes for Energy (2023)",
+      "publisher": "National Academies of Sciences, Engineering, and Medicine",
+      "version": "2023",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK591034/",
+      "retrieved_at": null,
+      "locator": "Chapter 6, EER equations for adults 19 years and older, inactive and low active categories",
+      "license": "Equations and factual parameters cited, no copied narrative",
+      "limitations": "Estimated usual daily expenditure for nonpregnant nonlactating adults, developed from US/Canada data. Individual prediction error and extrapolation to Chinese adults. Excludes new planned exercise increment.",
+      "checked_on": "2026-12-15",
+      "verification_status": "pending",
+      "usable_for_estimation": false,
+      "verification_method": "Bibliographic reference only. Chapter body was not obtained from NCBI or National Academies in this environment. Runtime coefficient evidence is the separately retrieved Health Canada federal table."
+    },
+    {
+      "source_id": "NHC_DIABETES_2023",
+      "title": "成人糖尿病食养指南（2023年版）",
+      "publisher": "国家卫生健康委员会",
+      "version": "2023",
+      "url": "https://www.nhc.gov.cn/wjw/c100378/202301/7faed9993c9b45aea158c5335346f282/files/1732844468278_20318.pdf",
+      "retrieved_at": "2026-12-15",
+      "locator": "附录3 第20页说明可食部生重与烹调油计入。仅用于份量口径，未把糖尿病处方套用于普通成人。",
+      "sha256": "2e03cd9e06b1a1faf67298647a01c5e5d2be9cd99aacb527732c51f1ee378d87",
+      "license": "Public government guide, factual method cited",
+      "limitations": "Clinical advice for diabetes, not used to assign clinical targets to general adults."
+    }
+  ]
+}

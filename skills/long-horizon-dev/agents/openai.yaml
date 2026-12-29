@@ -1,0 +1,4 @@
+interface:
+  display_name: "长程开发防跑偏"
+  short_description: "长程开发中恢复目标、追查根因、控制复杂度，按真实用户结果收敛交付"
+  default_prompt: "使用 $long-horizon-dev 接续本次开发，核对最新目标、现场和额度，按用户实际能完成的任务验证并交付。"

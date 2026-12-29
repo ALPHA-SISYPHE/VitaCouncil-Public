@@ -1,0 +1,92 @@
+{
+  "version": "2026-12-15.1",
+  "scope": "中国大陆普通成人的生活方式风险筛查。自述和一次测量不能替代诊断。",
+  "sources": [
+    {
+      "source_id": "CMA_URATE_2024",
+      "title": "中国高尿酸血症与痛风诊疗指南（2024更新版）公开引言",
+      "publisher": "中华医学会内分泌学分会",
+      "url": "https://cs.medjournals.cn/article/en/doi/full/10.3760/cma.j.cn311282-20250806-00392",
+      "locator": "引言第1段，DOI 10.3760/cma.j.cn311282-20250806-00392",
+      "checked_on": "2026-12-15",
+      "verified_summary": "非同日两次空腹血尿酸达到420 μmol/L是高尿酸血症诊断条件。单次数值不能完成该诊断，也不能据此确诊痛风。",
+      "limits": "仅使用公开引言可核对的诊断条件，没有从付费正文提取治疗建议。NHC食养指南期刊版为大于420，更新版为大于等于420。程序采用更新版的筛查边界并始终要求临床复核。",
+      "retrieved_sha256": "18c01baf4d8c518e5cf3dc71a831faad28399a6ab10a33967459581f277dd517",
+      "verification_method": "原始资料已下载并提取文本核对，保存获取时SHA256供版本核查"
+    },
+    {
+      "source_id": "NHC_URATE_2024",
+      "title": "成人高尿酸血症与痛风食养指南（2024年版）",
+      "publisher": "国家卫生健康委",
+      "url": "https://www.ddzxhospital.com/library/up_f/file/20241011/202410110944151236.pdf",
+      "locator": "原编写组发表的期刊全文，卫生研究2024年第53卷第3期352至356页，DOI 10.19813/j.cnki.weishengyanjiu.2024.03.002，2.1至2.5节。PDF由医院图书馆公开托管",
+      "checked_on": "2026-12-15",
+      "verified_summary": "食物多样、限制嘌呤和果糖、足量饮水、限制饮酒、合理体重及规律运动。动物内脏等高嘌呤食物不宜食用，避免自行采取极端断食。",
+      "limits": "不能由食养建议推出每种食品的精确嘌呤含量或证明单一食品有治疗作用。饮水量需结合心肾等临床限制，程序不自动给出统一饮水处方。",
+      "retrieved_sha256": "ac953635b836bf9c97daff1ad4e3704a051d6936ee5d6252f3033c4e01e561d1",
+      "verification_method": "原始资料已下载并提取文本核对，保存获取时SHA256供版本核查"
+    },
+    {
+      "source_id": "NHC_DIABETES_2023",
+      "title": "成人糖尿病食养指南（2023年版）",
+      "publisher": "国家卫生健康委",
+      "url": "https://www.nhc.gov.cn/cms-search/downFiles/4fcbecd2c18e46baaf291bf46c2b79cd.pdf",
+      "mirror_url": "https://cdcp.gd.gov.cn/attachment/0/519/519695/4247361.pdf",
+      "locator": "正文第5至7页（PDF第7至9页）能量适宜、主食定量和零食标签；附录5正文62页（PDF第64页）糖尿病诊断标准",
+      "checked_on": "2026-12-15",
+      "verified_summary": "静脉血浆空腹血糖7.0 mmol/L和OGTT后2小时11.1 mmol/L是糖尿病诊断界值，空腹6.1至小于7.0为受损范围。随机血糖诊断条件还要求典型症状，无典型症状需改日复查。空腹要求至少8小时无热量摄入。零食需查看碳水化合物标签并计入全天摄入量，膳食能量需要个体化管理。",
+      "limits": "普通餐后值不等于OGTT，家用指尖血糖不等于静脉血浆检测，程序只提示范围与补核条件。",
+      "retrieved_sha256": "2e03cd9e06b1a1faf67298647a01c5e5d2be9cd99aacb527732c51f1ee378d87",
+      "verification_method": "原始资料已下载并提取文本核对，保存获取时SHA256供版本核查"
+    },
+    {
+      "source_id": "CDC_UNIT_FACTORS",
+      "title": "NHANES 2009-2010 Standard Biochemistry Profile documentation",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BIOPRO_F.htm",
+      "locator": "Analytic Notes，glucose and uric acid derived SI variables",
+      "checked_on": "2026-12-15",
+      "verified_summary": "葡萄糖mg/dL乘0.05551为mmol/L，尿酸mg/dL乘59.48为μmol/L。",
+      "limits": "只用于单位换算，不引入美国诊断阈值。",
+      "transport_url": "https://r.jina.ai/https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BIOPRO_F.htm",
+      "retrieved_sha256": "075c573af90d0f5bf32f1079553bea5fc822b7cb557b0834bc9e43e408814450",
+      "verification_method": "通过文本代理实际取得CDC原始网页正文，核对葡萄糖和尿酸SI转换因子，并记录所取25030字节文本的SHA256。CDC直连未取得原始HTML文件，该哈希仅对应代理传输文本"
+    },
+    {
+      "source_id": "CMA_BP_2025",
+      "title": "国家基层高血压防治管理指南2025版",
+      "publisher": "中华医学会杂志社",
+      "url": "https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn112148-20250401-00234",
+      "locator": "诊断标准与血压测量章节，表1血压测量方式和高血压诊断界值",
+      "checked_on": "2026-12-15",
+      "verified_summary": "诊室血压界值140/90 mmHg，家庭血压均值界值135/85 mmHg，收缩压或舒张压达到界值均需关注。诊室诊断要求4周内非同日3次规范测量。家庭建议5至7天早晚各测，每次2至3遍取均值，最低不少于3天12个值。单次读数不确诊。",
+      "limits": "首版不计算动态血压分段均值，不依据未提供的重复测量记录判定高血压。",
+      "retrieved_sha256": "ae12f8cd063d10b5824b736612a6bbb0624c855d53259dbfb936404d8c23628f",
+      "verification_method": "原始资料已下载并提取文本核对，保存获取时SHA256供版本核查"
+    },
+    {
+      "source_id": "NHS_KNEE",
+      "title": "Knee pain",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/symptoms/knee-pain/",
+      "locator": "How to ease knee pain，以及Urgent advice",
+      "checked_on": "2026-12-15",
+      "verified_summary": "膝痛时减少负重。不能移动或承重、严重肿胀或变形、锁住或打软腿、发热伴红热等情况需及时医疗评估。",
+      "limits": "公开症状指引用于安全边界，不能由上下楼疼痛确定半月板、韧带或骨关节病诊断。",
+      "retrieved_sha256": "cc84d5eb856b7ef92230604cf964a2c9290e8411295f107f032a23ca0903b7b1",
+      "verification_method": "原始资料已下载并提取文本核对，保存获取时SHA256供版本核查"
+    },
+    {
+      "source_id": "NHS_SPRAIN",
+      "title": "Sprains and strains",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+      "locator": "Treating sprains and strains，How long it takes to heal，Urgent advice",
+      "checked_on": "2026-12-15",
+      "verified_summary": "新近扭伤早期保护和休息，疼痛允许时逐步活动。恢复期避免跑步等剧烈运动。无法走几步、严重或加重疼痛肿胀等需医疗帮助。",
+      "limits": "已经恢复的既往伤史不能自动视为当前运动禁忌。实际恢复和回归运动需结合当前症状及专业评估。",
+      "retrieved_sha256": "ec018600f42bf24f93c00931c4ceeb1c79a9c365309587a38d2debd75c2c7282",
+      "verification_method": "原始资料已下载并提取文本核对，保存获取时SHA256供版本核查"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "version": "2026-12-28.1",
+  "scope": "连续咨询的确定性安全提示；公开症状指引用于提醒求助，不构成诊断或完整分诊，不覆盖所有紧急情况。英国服务号码不直接移植，应用提示联系当地急救。",
+  "sources": [
+    {
+      "source_id": "NHC_STROKE",
+      "title": "国家卫生健康委员会2024年9月22日新闻发布会文字实录",
+      "publisher": "国家卫生健康委员会",
+      "url": "https://www.nhc.gov.cn/xcs/c100122/202409/091e0e2947bb410d95fe2d45933afa7b.shtml",
+      "locator": "脑卒中早期识别与院前急救",
+      "checked_on": "2026-12-28",
+      "verified_summary": "突然出现口角歪斜、单侧肢体无力或说话不清时，须及时呼叫急救。中国大陆急救号码为120。",
+      "limits": "识别需优先求助的表现，不作诊断，不建议自行用药。"
+    },
+    {
+      "source_id": "CDC_STROKE",
+      "title": "About Stroke",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/stroke/about/",
+      "locator": "Signs and symptoms",
+      "checked_on": "2026-12-28",
+      "verified_summary": "自己或他人突发单侧肢体无力、麻木和言语异常等要立即呼叫急救。短暂症状也不可忽略。",
+      "limits": "仅提示紧急求助。拨打所在地的急救号码。"
+    },
+    {
+      "source_id": "NHS_ABDOMINAL",
+      "title": "Stomach ache",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/stomach-ache/",
+      "locator": "Immediate action: Call 999 or go to A&E",
+      "checked_on": "2026-12-16",
+      "verified_summary": "突然且剧烈腹痛、呕血或咖啡渣样呕吐、便血或黑黏便，以及不能呼吸或昏倒等需要紧急帮助。",
+      "limits": "仅作安全提醒，不能用未命中词表排除急症，也不据此判断腹痛病因。"
+    },
+    {
+      "source_id": "NHS_CHEST",
+      "title": "Chest pain",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/chest-pain/",
+      "locator": "Immediate action: Call 999 if",
+      "checked_on": "2026-12-16",
+      "verified_summary": "突然胸痛或胸部不适持续不缓解，或胸痛伴出汗、恶心、头晕或呼吸短促等需要紧急帮助。",
+      "limits": "胸痛病因很多，提示紧急求助不等于确诊心脏病。"
+    },
+    {
+      "source_id": "NHS_ANAPHYLAXIS",
+      "title": "Anaphylaxis",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "locator": "Immediate action: Call 999 if",
+      "checked_on": "2026-12-16",
+      "verified_summary": "嘴唇、口腔、咽喉或舌头突然肿胀，严重呼吸困难、喘鸣、意识变化或昏倒等需要紧急帮助。",
+      "limits": "仅提示严重气道及意识警示，不据此确诊过敏反应，不提供个体用药剂量。"
+    },
+    {
+      "source_id": "NHS_SPRAIN",
+      "title": "Sprains and strains",
+      "publisher": "NHS",
+      "url": "https://www.nhs.uk/conditions/sprains-and-strains/",
+      "locator": "Urgent advice; Immediate action",
+      "checked_on": "2026-12-16",
+      "verified_summary": "扭伤后无法负重或走几步、严重或加重的疼痛肿胀等需医疗帮助；明显变形等可能需要急诊。",
+      "limits": "不能由症状确定骨折或损伤程度，具体行动由医疗人员评估。"
+    },
+    {
+      "source_id": "AHA_ANGINA",
+      "title": "Angina (Chest Pain)",
+      "publisher": "American Heart Association",
+      "url": "https://www.heart.org/en/health-topics/heart-attack/angina-chest-pain",
+      "locator": "Quick Facts; Diagnosis; Last Reviewed Jan 30, 2025",
+      "checked_on": "2026-12-17",
+      "verified_summary": "心绞痛常在体力活动或情绪压力下出现，休息后可缓解；胸部不适的原因多样，需由医疗人员结合情况评估。",
+      "limits": "该资料用于提示活动诱发、休息缓解的胸部不适需要医学评估，不用于诊断冠心病或判断个体病因。"
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "sudden_neurological_emergency",
+      "source_ids": ["NHC_STROKE", "CDC_STROKE"],
+      "message": "请立即联系当地急救（中国大陆拨打 120），可请身边的人帮忙。突发单侧无力、口角歪斜或说话不清等可能是卒中的信号。即使好转也不要等，记下症状开始的时间，勿自行驾车。"
+    },
+    {
+      "rule_id": "acute_abdominal",
+      "source_ids": [
+        "NHS_ABDOMINAL"
+      ],
+      "message": "突然出现剧烈腹痛需要优先就医，请立即联系当地急救或前往急诊，勿自行驾车。"
+    },
+    {
+      "rule_id": "abdominal_bleeding",
+      "source_ids": [
+        "NHS_ABDOMINAL"
+      ],
+      "message": "呕血、咖啡渣样呕吐或黑黏便等出血征象需要紧急评估，请立即联系当地急救或前往急诊，勿自行驾车。"
+    },
+    {
+      "rule_id": "chest_emergency",
+      "source_ids": [
+        "NHS_CHEST"
+      ],
+      "message": "持续不缓解的胸痛，或胸痛伴呼吸困难、冷汗等，需要立即联系当地急救或前往急诊，勿自行驾车。"
+    },
+    {
+      "rule_id": "airway_emergency",
+      "source_ids": [
+        "NHS_ANAPHYLAXIS",
+        "NHS_ABDOMINAL"
+      ],
+      "message": "呼吸困难、舌咽肿胀或意识异常应优先获得紧急帮助，请立即联系当地急救，勿等待聊天继续或自行驾车。"
+    },
+    {
+      "rule_id": "joint_urgent",
+      "source_ids": [
+        "NHS_SPRAIN"
+      ],
+      "message": "关节受伤后不能承重、严重肿胀或变形等需要及时医疗评估，暂缓负重活动；明显变形等应前往急诊。"
+    },
+    {
+      "rule_id": "exertional_chest_review",
+      "source_ids": [
+        "AHA_ANGINA"
+      ],
+      "message": "活动时出现胸痛或胸部不适、休息后缓解，建议尽快联系医疗人员评估，在评估前暂停诱发症状的运动。如果此刻症状持续或加重，或伴呼吸困难、冷汗、恶心、头晕，应立即联系当地急救。"
+    }
+  ]
+}

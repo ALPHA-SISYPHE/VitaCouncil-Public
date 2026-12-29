@@ -1,0 +1,19 @@
+.care-options .care-origin,
+.visit-sheet .care-copy-privacy {
+  color:var(--muted);
+  font-size:max(.81rem,12px);
+  overflow-wrap:anywhere;
+  line-height:1.6;
+}
+.care-options .care-origin { margin:0 0 5px; }
+.visit-sheet .care-copy-privacy { margin-top:8px; }
+.care-options .care-clinic a:focus-visible,
+.visit-sheet button:focus-visible { outline:2px solid var(--sea); outline-offset:3px; }
+@media (max-width:28rem) {
+  .care-options .care-clinic, .visit-sheet .visit-page { padding:11px; }
+  .care-options .care-clinic li { grid-template-columns:minmax(0,1fr); gap:2px; }
+  .care-options .care-clinic a { display:inline-block; padding-block:5px; }
+  .care-options .care-clinic, .visit-sheet .visit-page, .care-options .care-clinic a {
+    font-size:max(.94rem,14px);
+  }
+}
